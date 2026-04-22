@@ -9,7 +9,7 @@
 
 Node.js scripts that run daily triage, tag-based performance digests, and walk-forward backtests on Meta Ads campaigns using the Graph API. Implements a 5-state creative lifecycle (Kill / Trim / Protect / Promote / Keep) with Blast Radius limits, Learning Phase auto-protection, and Blended Health safety net.
 
-**Full framework writeup**: [Retention Blog — 메타 광고 소재 교체 의사결정 프레임워크](https://retn.kr/blog/) (TODO: link when published)
+**Full framework writeup**: [Retention Blog — 메타 광고 소재 교체 의사결정 프레임워크](https://retn.kr/meta-ads-creative-decision-framework/) (publishes 2026-04-23)
 
 ---
 
