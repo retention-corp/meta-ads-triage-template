@@ -1,0 +1,33 @@
+{
+	"name": "meta-ads-triage-template",
+	"version": "1.3.0",
+	"description": "Meta Ads creative triage & backtest framework — Kill/Trim/Protect/Promote lifecycle with Blast Radius and Learning Phase protection.",
+	"type": "module",
+	"license": "MIT",
+	"homepage": "https://github.com/retention-corp/meta-ads-triage-template",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/retention-corp/meta-ads-triage-template.git"
+	},
+	"author": "Retention Corp. (https://retn.kr)",
+	"keywords": [
+		"meta-ads",
+		"facebook-ads",
+		"instagram-ads",
+		"performance-marketing",
+		"creative-testing",
+		"roas",
+		"cpa",
+		"ads-automation",
+		"graph-api"
+	],
+	"scripts": {
+		"triage": "node scripts/meta-ads-triage.mjs",
+		"tag-digest": "node scripts/meta-ads-tag.mjs",
+		"backtest": "node scripts/meta-ads-backtest.mjs",
+		"lint": "node --check scripts/lib/*.mjs scripts/*.mjs"
+	},
+	"engines": {
+		"node": ">=20"
+	}
+}

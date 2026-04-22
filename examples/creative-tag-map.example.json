@@ -1,0 +1,64 @@
+{
+	"_schema_version": "1.0",
+	"_description": "Nextground 캠페인 소재 이름 → 태그 매핑. meta-ads-triage.mjs와 meta-ads-tag.mjs가 참조한다. 이름 규칙은 'YYMMDD-prefix-handle' 패턴.",
+	"_updated": "2026-04-20",
+
+	"prefix_to_tags": {
+		"pa": { "creator_type": "pa", "angle": "social-proof" },
+		"core": { "creator_type": "internal", "angle": "feature" },
+		"ssul": { "creator_type": "internal", "angle": "review" },
+		"spr": { "creator_type": "internal", "angle": "price" },
+		"kge": { "creator_type": "internal", "angle": "how-to" },
+		"yny": { "creator_type": "internal", "angle": "story" },
+		"charim": { "creator_type": "internal", "angle": "story" },
+		"phone": { "creator_type": "internal", "angle": "how-to" },
+		"commu": { "creator_type": "internal", "angle": "social-proof" },
+		"makers": { "creator_type": "internal", "angle": "feature" },
+		"test": {
+			"creator_type": "internal",
+			"angle": "unknown",
+			"stage": "launch"
+		},
+		"jssg": { "creator_type": "internal", "angle": "review" },
+		"nervous": { "creator_type": "internal", "angle": "story" },
+		"wolse": { "creator_type": "internal", "angle": "price" },
+		"wedding": { "creator_type": "internal", "angle": "story" },
+		"magazin": { "creator_type": "internal", "angle": "feature" },
+		"memo": { "creator_type": "internal", "angle": "feature" },
+		"real": { "creator_type": "internal", "angle": "review" },
+		"men": { "creator_type": "internal", "angle": "review" },
+		"worker": { "creator_type": "internal", "angle": "story" },
+		"general": { "creator_type": "internal", "angle": "feature" },
+		"carousel": {
+			"creator_type": "internal",
+			"angle": "feature",
+			"format": "carousel"
+		}
+	},
+
+	"format_hints": {
+		"video": "video",
+		"carousel": "carousel",
+		"cartoon": "image",
+		"1cut": "image",
+		"visual": "image"
+	},
+
+	"handle_overrides": {
+		"eun_jin_n": { "creator_type": "pa" },
+		"sans.magazine": { "creator_type": "pa" },
+		"kang_mi_ming": { "creator_type": "pa" },
+		"nazipmaryeon": { "creator_type": "pa" },
+		"chaelim": { "creator_type": "ugc" },
+		"bzbh": { "creator_type": "internal" }
+	},
+
+	"default": {
+		"format": "image",
+		"angle": "unknown",
+		"creator_type": "internal",
+		"stage": "launch"
+	},
+
+	"parse_rule_note": "이름 규칙: '(YYMMDD)-(prefix)-(handle_or_variant)'. 'Test - ' 접두는 stage=launch로 표시. 동일 prefix가 여러 번 있으면 첫 매칭 우선. handle_overrides는 최종 우선순위."
+}

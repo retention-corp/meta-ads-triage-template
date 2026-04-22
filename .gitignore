@@ -1,0 +1,8 @@
+node_modules/
+.env
+.env.local
+reports/*.md
+reports/*.csv
+!reports/.gitkeep
+.DS_Store
+*.log
